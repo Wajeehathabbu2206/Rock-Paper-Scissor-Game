@@ -56,4 +56,8 @@ rock-paper-scissors/
 
 ---
 
+### 🧑‍💻 Author
+- Wajeeha
+- 🔗 [GitHub Profile](https://github.com/Wajeehathabbu2206)
 
+---
